@@ -1,1 +1,1 @@
-Welcome to the privacybydesign.irmamobile wiki!
+- [Setup](Setup)
